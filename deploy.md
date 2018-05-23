@@ -1,3 +1,11 @@
+### 提交代码
+```bash
+
+git push origin HEAD:refs/for/<branch>
+
+```
+
+
 ### 开发环境部署
 
 ```bash
@@ -22,7 +30,7 @@ git pull
 exit
 sudo su -
 
-webpackfdl test install
+fdl test install
 
 
 
