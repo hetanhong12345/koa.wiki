@@ -35,3 +35,9 @@ fdl test install
 
 
 ```
+### 生产环境部署
+
+```bash
+fdl web0 install
+
+```
