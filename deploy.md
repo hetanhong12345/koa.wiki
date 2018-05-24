@@ -21,7 +21,9 @@ npm run dev
 * 拉取分支代码
 * 退出
 * 切换跟目录
+* 切换root用户
 * 执行打包脚本
+
 ```bash
 su www
 cd web
