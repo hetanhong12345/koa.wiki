@@ -11,5 +11,5 @@
 * 伴鱼绘本 ：https://www.ipalfish.com/klian/web/dist/desk/reading/index.html
 * 下载中心：https://www.ipalfish.com/klian/web/dist/desk/home/download-center.html
 * 关于我们：https://www.ipalfish.com/klian/web/dist/desk/home/about-us.html
-* 外教团队：https://www.ipalfish.com/klian/web/dist/desk/home/foreign-teachers.htm
+* 外教团队：https://www.ipalfish.com/klian/web/dist/desk/home/foreign-teachers.html
 * 课程体系：https://www.ipalfish.com/klian/web/dist/desk/home/curriculum-system.html
