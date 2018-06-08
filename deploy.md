@@ -18,19 +18,22 @@ npm run dev
 * 登录服务器
 * 切换www用户
 * 切换web目录
-* 拉取分支代码
-* 退出
-* 切换跟目录
-* 切换root用户
+* 拉取分支代码 git fetch
+
+* 退出/切换root用户
+* 合并分支代码 git merge
+* 切换根目录
 * 执行打包脚本
 
 ```bash
-su www
-cd web
-
-git pull
-exit
 sudo su -
+cd web
+su www
+git fetch
+exit
+git merge
+cd ~
+
 
 fdl test install
 
