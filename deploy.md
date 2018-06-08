@@ -13,7 +13,8 @@ fis3 release -wL -d ../release_path
 npm run dev
 
 ```
-
+## 文件系统也许不同 
+* git config  core.filemode false
 ### 测试环境发布
 * 登录服务器
 * 切换www用户
