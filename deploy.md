@@ -57,3 +57,8 @@ fdl web0 install
 
 * hetanhong
 * cjz8DgLf2r9qTUtC
+
+## palfishweb0 
+
+* hetanhong
+* fk\hWp%7t"`%fcVtGa6G!
