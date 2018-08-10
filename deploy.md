@@ -1,3 +1,6 @@
+
+### change-id
+scp -p -P 29418 hetanhong@op.ipalfish.com:hooks/commit-msg .git/hooks/
 ### 提交代码
 ```bash
 
