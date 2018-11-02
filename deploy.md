@@ -1,5 +1,5 @@
-* flush dns
-sudo dscacheutil -flushcache
+### flush dns
+* sudo dscacheutil -flushcache
 
 ### change-id
 scp -p -P 29418 hetanhong@op.ipalfish.com:hooks/commit-msg .git/hooks/
